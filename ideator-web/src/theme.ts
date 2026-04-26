@@ -1,0 +1,15 @@
+export const C = {
+  primary:    '#0A2540',
+  accent:     '#3B82F6',
+  success:    '#22C55E',
+  warning:    '#F59E0B',
+  error:      '#EF4444',
+  bg:         '#F4F7FA',
+  card:       '#FFFFFF',
+  text:       '#0A2540',
+  muted:      '#64748B',
+  border:     '#E2E8F0',
+  darkCard:   '#0F3460',
+  purple:     '#8B5CF6',
+  pink:       '#EC4899',
+};

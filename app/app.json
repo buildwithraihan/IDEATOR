@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "IDEATOR Control",
+    "slug": "ideator-control",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A2540"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.ideator.control",
+      "buildNumber": "1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A2540"
+      },
+      "package": "com.ideator.control",
+      "versionCode": 1,
+      "permissions": ["CAMERA", "INTERNET"]
+    },
+    "plugins": [
+      ["expo-camera", {
+        "cameraPermission": "IDEATOR Control needs camera access to scan QR codes."
+      }]
+    ],
+    "extra": {
+      "eas": { "projectId": "your-eas-project-id" }
+    }
+  }
+}
